@@ -5,21 +5,21 @@
 class Skimd < Formula
   desc "TUI markdown viewer for quick document review in terminal"
   homepage "https://github.com/lunemis/skimd"
-  version "0.1.0"
+  version "0.2.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/lunemis/skimd/releases/download/v0.1.0/skimd_0.1.0_darwin_amd64.tar.gz"
-      sha256 "b88d8b7f21eaa003d6fe9b57ae6d887cc082d14d03b40ccee37a12912ae421fe"
+      url "https://github.com/lunemis/skimd/releases/download/v0.2.0/skimd_0.2.0_darwin_amd64.tar.gz"
+      sha256 "216f79af0432ba377689003c823f761bf960e858c17838f589ed95f1bff2895e"
 
       define_method(:install) do
         bin.install "skimd"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/lunemis/skimd/releases/download/v0.1.0/skimd_0.1.0_darwin_arm64.tar.gz"
-      sha256 "979d695daa69e96cd7bacf01791ed37a1e32b25ff90b2c8ca40fb05f714e1501"
+      url "https://github.com/lunemis/skimd/releases/download/v0.2.0/skimd_0.2.0_darwin_arm64.tar.gz"
+      sha256 "aa299bcb74a6a83b826e645b1d7111c00aaa9ed1df99121414c952f48b5c2d3a"
 
       define_method(:install) do
         bin.install "skimd"
@@ -29,15 +29,15 @@ class Skimd < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/lunemis/skimd/releases/download/v0.1.0/skimd_0.1.0_linux_amd64.tar.gz"
-      sha256 "7b06917809957c43db89499c2859195d8fb88d09d8520f4a1b9e8c326b821ac3"
+      url "https://github.com/lunemis/skimd/releases/download/v0.2.0/skimd_0.2.0_linux_amd64.tar.gz"
+      sha256 "0e96ed8542587cdb571206cc8a47adc9d4aad7e9a304c523a1b277b27d2a2176"
       define_method(:install) do
         bin.install "skimd"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/lunemis/skimd/releases/download/v0.1.0/skimd_0.1.0_linux_arm64.tar.gz"
-      sha256 "7a204d576295b46402d3882b801890809190d6488ba82f042eadd05df21fca0b"
+      url "https://github.com/lunemis/skimd/releases/download/v0.2.0/skimd_0.2.0_linux_arm64.tar.gz"
+      sha256 "8af0fd4a2b7246daaefc8d4c28deed31d2eb7a16810d3f1549baaab7968e18d6"
       define_method(:install) do
         bin.install "skimd"
       end
